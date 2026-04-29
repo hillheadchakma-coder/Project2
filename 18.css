@@ -1,0 +1,75 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eef2f7;
+}
+
+/* Header */
+.header {
+    background-color: #2563eb;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Main container */
+.main {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+/* Form box */
+.form-box {
+    width: 320px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Inputs */
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 8px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Buttons */
+input[type="submit"],
+input[type="reset"] {
+    padding: 8px 12px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    background-color: #2563eb;
+    color: white;
+    cursor: pointer;
+}
+
+input[type="reset"] {
+    background-color: #6b7280;
+}
+
+/* Hover effect */
+input[type="submit"]:hover {
+    background-color: #1d4ed8;
+}
+
+/* Register text */
+.register {
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    margin-top: 50px;
+    padding: 10px;
+    background-color: #2563eb;
+    color: white;
+}

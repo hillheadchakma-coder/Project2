@@ -1,0 +1,108 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f3f4f6;
+}
+
+/* Header */
+.header {
+    background: #2563eb;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Container */
+.container {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+/* Form card */
+.form-card {
+    width: 400px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Labels */
+label {
+    font-weight: bold;
+    display: block;
+    margin-top: 10px;
+}
+
+/* Inputs */
+input, textarea, select {
+    width: 100%;
+    padding: 8px;
+    margin: 6px 0 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+/* Inline items (radio + checkbox FIXED) */
+.inline {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 8px 0 10px 0;
+}
+
+/* Style each option (Male/Female etc.) */
+.inline label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    background: #f1f5f9;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* Remove full width for radio/checkbox */
+.inline input {
+    width: auto;
+    margin: 0;
+}
+
+/* Buttons */
+input[type="submit"],
+input[type="reset"] {
+    width: 48%;
+    margin-top: 10px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* Reset button color */
+input[type="reset"] {
+    background: #6b7280;
+}
+
+/* Hover */
+input[type="submit"]:hover {
+    background: #1d4ed8;
+}
+
+/* Login link */
+.login-link {
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+/* Footer */
+.footer {
+    margin-top: 40px;
+    background: #2563eb;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}

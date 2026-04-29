@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Practical 18 - Login Demo</title>
+    <link rel="stylesheet" href="C:\Users\Hillhead\Desktop\web teachnology\css\Practical16\18.css">
+</head>
+<body>
+
+   
+    <div class="header">
+        <h2>Hillhead Portal</h2>
+        <p>Simple login form with basic validation</p>
+    </div>
+
+   
+    <div class="main">
+        <div class="form-box">
+            <form onsubmit="return checkForm()">
+                <fieldset>
+                    <legend>User Login</legend>
+
+                    <label>Email</label>
+                    <input type="email" id="userEmail" placeholder="Enter email">
+
+                    <label>Password</label>
+                    <input type="password" id="userPass" placeholder="Enter password">
+
+                    <br><br>
+
+                    <input type="submit" value="Sign In">
+                    <input type="reset" value="Clear">
+
+                    <p class="register">
+                        New user? <a href="C:\Users\Hillhead\Desktop\web teachnology\practical11.html\practical18b.html">Create account</a>
+                    </p>
+
+                </fieldset>
+            </form>
+        </div>
+    </div>
+
+   
+    <script>
+        function checkForm()
+        {
+            var email = document.getElementById("userEmail").value;
+            var pass = document.getElementById("userPass").value;
+
+            if(email === "" || pass === "")
+            {
+                alert("All fields are required!");
+                return false;
+            }
+            else
+            {
+                alert("Login successful (demo)");
+                return true;
+            }
+        }
+    </script>
+
+   
+    <div class="footer">
+        <p>&copy; 2026 Hillhead Chakma</p>
+    </div>
+
+</body>
+</html>
